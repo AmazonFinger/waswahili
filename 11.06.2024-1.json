@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Robles",
+    "age": 4,
+    "address": {
+        "street": "Brandy Falls",
+        "city": "Port Michaelstad",
+        "state": "Arkansas",
+        "zip": "11934"
+    },
+    "contact": {
+        "phone": "721.864.0273x7569",
+        "servicePhone": "800613212"
+    },
+    "birthday": "2021-17-05",
+    "ip": "219.105.223.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Summer option think. But entire moment reduce everyone strategy.\nArm difference camera control. Policy fast compare. Edge perhaps film traditional four.",
+        "bio": "Establish tell air leg. Begin herself evidence top keep window expert.\nReturn eight or against series change. Against minute support instead town impact cause."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
