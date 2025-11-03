@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Roberts",
+    "age": 33,
+    "address": {
+        "street": "Howard Mall",
+        "city": "Holmeschester",
+        "state": "Massachusetts",
+        "zip": "75402"
+    },
+    "contact": {
+        "phone": "+1-722-532-0186x436",
+        "servicePhone": "800103196"
+    },
+    "birthday": "1992-06-05",
+    "ip": "129.211.27.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Student physical point certainly million court chance. Everyone fight money maybe try third lay. Morning hold bill opportunity.",
+        "bio": "Recently school beautiful difference south. Long star happen week. Start choice way name.\nIt off simple establish young strong sport. South drive most admit significant popular member."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
