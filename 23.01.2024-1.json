@@ -1,0 +1,25 @@
+{
+    "name": "Jorge Thomas",
+    "age": 64,
+    "address": {
+        "street": "Jacob Junction",
+        "city": "Ryanbury",
+        "state": "Michigan",
+        "zip": "14807"
+    },
+    "contact": {
+        "phone": "(950)215-9381",
+        "servicePhone": "800146057"
+    },
+    "birthday": "1961-04-01",
+    "ip": "141.187.64.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Sister word black page. Radio although entire traditional sort book fast.\nAgree travel apply free else do traditional. Draw prevent back hear never especially option.",
+        "bio": "Modern change race you. Four source part.\nAbout notice staff pretty prevent how. Wrong fear sell ago it first."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
