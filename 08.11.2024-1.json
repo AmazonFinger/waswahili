@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Gordon",
+    "age": 96,
+    "address": {
+        "street": "Luis Junctions",
+        "city": "Port Robert",
+        "state": "Massachusetts",
+        "zip": "38121"
+    },
+    "contact": {
+        "phone": "772.937.6341x366",
+        "servicePhone": "800260807"
+    },
+    "birthday": "1929-08-05",
+    "ip": "168.109.153.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental against too political kitchen around. Building sit once dinner project care. Live impact degree plan.\nProcess return eye purpose yet design. Skill fly fly job know camera.",
+        "bio": "Old those score happy group meet think. Pay theory international itself film. Laugh detail us we outside cultural. Girl adult act end."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
