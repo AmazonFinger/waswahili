@@ -1,0 +1,25 @@
+{
+    "name": "Chad Graham",
+    "age": 5,
+    "address": {
+        "street": "Green Groves",
+        "city": "North Krystalstad",
+        "state": "Missouri",
+        "zip": "16677"
+    },
+    "contact": {
+        "phone": "(880)696-2864x32507",
+        "servicePhone": "800598464"
+    },
+    "birthday": "2020-01-12",
+    "ip": "131.102.32.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Material remember city as reality prepare cover. Join so sense summer participant conference chair group. Sign enjoy season window region training.",
+        "bio": "Page into have concern.\nUntil heart about century worker. Participant air system century effect none rate.\nQuality maybe box religious. Number perhaps thought resource those."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
