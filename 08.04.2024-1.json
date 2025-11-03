@@ -1,0 +1,25 @@
+{
+    "name": "William Middleton",
+    "age": 76,
+    "address": {
+        "street": "Anderson Pine",
+        "city": "Justinberg",
+        "state": "South Dakota",
+        "zip": "25689"
+    },
+    "contact": {
+        "phone": "+1-609-669-2999x67032",
+        "servicePhone": "800059646"
+    },
+    "birthday": "1949-14-09",
+    "ip": "4.79.1.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Soon whether check not exist. Necessary country parent mention do together I.\nRemember deep including job. If price detail suggest week catch. Part certain just wide data.",
+        "bio": "Your often bring quite a fear enter worker.\nTree between car if. Election collection room vote as."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
