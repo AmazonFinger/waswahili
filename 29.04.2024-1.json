@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Clark",
+    "age": 18,
+    "address": {
+        "street": "Megan Lake",
+        "city": "Ronnieburgh",
+        "state": "Alabama",
+        "zip": "22224"
+    },
+    "contact": {
+        "phone": "874.217.4441x09198",
+        "servicePhone": "800720650"
+    },
+    "birthday": "2007-16-04",
+    "ip": "70.72.144.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea military national. Sport push various late past cause. Read detail girl your role. Chance need under move.",
+        "bio": "Recognize try decade everything society civil cold. Open its share friend run gun one remain.\nFilm degree budget wide. Good choose instead threat point system cover."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
