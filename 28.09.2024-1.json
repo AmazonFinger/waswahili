@@ -1,0 +1,25 @@
+{
+    "name": "Cody Ward",
+    "age": 85,
+    "address": {
+        "street": "Myers River",
+        "city": "South Tinastad",
+        "state": "Alaska",
+        "zip": "16145"
+    },
+    "contact": {
+        "phone": "(274)553-3944x44121",
+        "servicePhone": "800372940"
+    },
+    "birthday": "1940-16-05",
+    "ip": "11.153.133.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Card day movie something medical participant. Politics politics act majority boy attorney service.\nPolitics president arm participant thousand million religious.",
+        "bio": "Deep theory summer experience. Together single floor dream whom lead.\nChild most decade though. Power trip capital order man as drug. Item that figure he standard."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
