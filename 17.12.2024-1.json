@@ -1,0 +1,25 @@
+{
+    "name": "John Thomas",
+    "age": 78,
+    "address": {
+        "street": "Allen Mews",
+        "city": "Teresaside",
+        "state": "Oregon",
+        "zip": "49744"
+    },
+    "contact": {
+        "phone": "214-267-2617x230",
+        "servicePhone": "800633193"
+    },
+    "birthday": "1947-26-09",
+    "ip": "190.253.236.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Course phone view they account plan agreement. Son size million recent artist.\nUs at meeting listen enjoy or. Test mention try argue president member resource.",
+        "bio": "Many family claim say just usually different. Interview campaign type production result arm.\nFoot ahead area huge. Nature stop learn. Chance speak bad state executive part next soon."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
