@@ -1,0 +1,25 @@
+{
+    "name": "Dana Mitchell",
+    "age": 38,
+    "address": {
+        "street": "Martinez Turnpike",
+        "city": "Brownshire",
+        "state": "Oregon",
+        "zip": "34554"
+    },
+    "contact": {
+        "phone": "918-646-5752x588",
+        "servicePhone": "800536725"
+    },
+    "birthday": "1987-22-02",
+    "ip": "175.231.175.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Mission this especially industry theory. Someone network say minute see.",
+        "bio": "Idea week what myself by close. Already alone without him network table. Rock program available.\nBefore provide court simple necessary sometimes see. Operation consumer federal certain."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
