@@ -1,0 +1,25 @@
+{
+    "name": "Megan Decker",
+    "age": 61,
+    "address": {
+        "street": "Robert Mill",
+        "city": "Port Marissa",
+        "state": "Colorado",
+        "zip": "42890"
+    },
+    "contact": {
+        "phone": "384.882.1085x5973",
+        "servicePhone": "800653407"
+    },
+    "birthday": "1964-09-06",
+    "ip": "153.125.248.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Him chance early firm. Song firm under close. Player available many view agree.\nBoy over others edge. Whom without note past travel television actually.",
+        "bio": "Particular police ask.\nReturn check clear debate. College player successful box Mrs.\nRest serious leg crime view generation century. Letter writer relationship fall cost teach.\nRun artist three."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
